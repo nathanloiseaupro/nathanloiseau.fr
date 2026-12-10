@@ -96,7 +96,7 @@
         (budget ? "Budget : " + budget + "\n" : "") +
         form.elements.nom.value.trim() + "\n" + form.elements.email.value.trim();
       var sujet = "Projet de " + form.elements.nom.value.trim();
-      window.location.href = "mailto:contact@nathanloiseau.fr?subject=" + encodeURIComponent(sujet) + "&body=" + encodeURIComponent(corps);
+      window.location.href = "mailto:nathanloiseaupro@gmail.com?subject=" + encodeURIComponent(sujet) + "&body=" + encodeURIComponent(corps);
     });
   }
 })();
